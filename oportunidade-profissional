@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado da Análise</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            margin-top:100px;
+            background:#f5f5f5;
+        }
+        #resultado{
+            display:none;
+        }
+    </style>
+</head>
+<body>
+
+<h2 id="carregando">Analisando compatibilidade da vaga...</h2>
+
+<div id="resultado">
+    <h1>🎉 Parabéns! 🎉</h1>
+
+    <h2>Você foi aprovada para a vaga de</h2>
+
+    <h1>👑 ESPOSA TROFÉU 👑</h1>
+
+    <p><b>Requisitos:</b></p>
+    <p>✔ Me aguentar todos os dias</p>
+    <p>✔ Rir das minhas piadas ruins</p>
+    <p>✔ Tolerar conversas sobre estoque e KPI</p>
+
+    <br>
+
+    <p><b>Benefícios:</b></p>
+    <p>❤️ Vale carinho</p>
+    <p>🍕 Vale pizza</p>
+    <p>📈 Plano de crescimento em casal</p>
+</div>
+
+<script>
+setTimeout(function(){
+    document.getElementById("carregando").style.display="none";
+    document.getElementById("resultado").style.display="block";
+},3000);
+</script>
+
+</body>
+</html>
